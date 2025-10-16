@@ -84,6 +84,41 @@ export default function ContactSales(): JSX.Element {
                     </p>
                 </header>
 
+                {/* Sales info section */}
+                <div className="mb-6 grid gap-3 sm:grid-cols-2">
+                    <div className="bg-slate-50 border border-gray-100 rounded-lg p-4">
+                        <h3 className="text-sm font-semibold text-slate-700">Sales contact</h3>
+                        <p className="text-sm text-slate-500 mt-2">
+                            Email:
+                            <a
+                                href="mailto:sales@propchain.example"
+                                className="ml-1 text-indigo-600 hover:underline"
+                            >
+                                sales@propchain.example
+                            </a>
+                        </p>
+                        <p className="text-sm text-slate-500 mt-1">
+                            Phone:
+                            <a href="tel:+15555550123" className="ml-1 text-indigo-600 hover:underline">
+                                +1 (555) 555-0123
+                            </a>
+                        </p>
+                    </div>
+
+                    <div className="bg-slate-50 border border-gray-100 rounded-lg p-4">
+                        <h3 className="text-sm font-semibold text-slate-700">Schedule a demo</h3>
+                        <p className="text-sm text-slate-500 mt-2">
+                            Prefer a walkthrough? Book a 30-minute demo and we'll tailor it to your needs.
+                        </p>
+                        <a
+                            href="/book-demo"
+                            className="inline-flex items-center gap-2 mt-3 text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-700 px-3 py-2 rounded"
+                        >
+                            Book demo <ArrowBigRightDashIcon className="h-4 w-4" />
+                        </a>
+                    </div>
+                </div>
+
                 <form onSubmit={handleSubmit} className="mt-5 grid gap-3" noValidate>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         <div className="flex flex-col">
