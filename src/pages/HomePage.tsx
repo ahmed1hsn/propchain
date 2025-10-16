@@ -189,9 +189,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onToggleFavorite, onProperty
             >
               Browse Properties
             </Link>
-            <button className="border-2 border-white/30 hover:border-white text-white hover:bg-white/10 px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300">
-              Contact Sales
-            </button>
+            <Link
+              to="/contact-sales"
+              className="border-2 hover:bg-white/10 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg"
+              >
+                Contact Sales
+            </Link>
           </div>
         </div>
       </section>
