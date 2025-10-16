@@ -1,4 +1,4 @@
-import { ArrowBigRightDashIcon, Loader2 } from "lucide-react";
+import { ArrowBigRightDashIcon, HandshakeIcon, Loader2 } from "lucide-react";
 import { useState, FormEvent } from "react";
 
 type FormData = {
@@ -116,6 +116,32 @@ export default function ContactSales(): JSX.Element {
                         >
                             Book demo <ArrowBigRightDashIcon className="h-4 w-4" />
                         </a>
+                    </div>
+
+                    <div className="bg-slate-50 border border-gray-100 rounded-lg p-4">
+                        <h3 className="text-sm font-semibold text-slate-700">Company</h3>
+                        <div className="mt-2 text-sm text-slate-500">
+                            <p>PropChain Inc.</p>
+                            <p className="mt-1">123 Market St, Suite 400</p>
+                            <p>San Francisco, CA 94103</p>
+                        </div>
+
+                        <div className="flex flex-col sm:flex-row sm:items-center gap-2 mt-3">
+                            <a
+                                href="/about"
+                                className="inline-flex items-center gap-2 text-sm font-semibold text-indigo-600 hover:underline"
+                            >
+                                Company profile
+                            </a>
+                            <a
+                                href="/support"
+                                className="w-fit flex items-center gap-2 text-sm font-semibold text-white bg-slate-800 hover:bg-slate-900 px-3 py-2 rounded"
+                            >
+                                Support <HandshakeIcon />
+                            </a>
+                        </div>
+
+                        <p className="text-xs text-slate-400 mt-3">Office hours: Mon–Fri, 9am–6pm PT</p>
                     </div>
                 </div>
 
